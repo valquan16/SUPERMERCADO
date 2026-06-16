@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>La Torre</title>
+
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="Assets/la torre.jpg" />
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+
+
+</head>
+<body> 
+    <header class="encabezado">
+        <nav class="barra-menu">
+            <div class="contenedor-menu">
+                
+
+                <a href="#" class="logo">
+                    <img src="Assets/logoTorre.svg" alt="La torre">
+                </a>
+
+                <button class="boton-menu" id="menuBtn">
+                   ☰
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#favoritos">Productos</a></li>
+                    <li><a href="#sobreMi">Nuestra Historia</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                     <li><a href=""><i class='fas fa-shopping-cart'></i></a>
+                    </li>
+                </ul>
+
+                <div class="contenedor-busqueda">
+                    <input type="text" placeholder="Buscar...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>    
+            </div>
+        </nav>
+    </header>
+
+    
+    <section id="galeria">
+        <div class="contenedor-galeria">
+            <figure class="item-galeria">
+                <img src="https://latorremx.vtexassets.com/assets/vtex.file-manager-graphql/images/6f8eb646-03f8-433e-807a-7a4cc9aeaeda___ea3a7f7de4e8161738a1d74427b51f7a.jpg" alt="Imagen 1">
+                <figcaption>Descripción Ejemplo 1 (opcional)</figcaption>
+            </figure>
+            <figure class="item-galeria">
+                <img src="https://latorremx.vtexassets.com/assets/vtex.file-manager-graphql/images/bbc22cf6-f439-4841-8571-e9552513e6f4___707989bf895f6a65f48f8c8d0f80fd5e.jpg" alt="Imagen 2">
+                <figcaption>Descripción Ejemplo 2 (opcional)</figcaption>
+            </figure>
+            <figure class="item-galeria">
+                <img src="https://latorremx.vtexassets.com/assets/vtex.file-manager-graphql/images/81d0d38f-6188-4011-be01-d5a5e0a73d89___4cfa75b97a877b6add699787912b0e1d.gif" alt="Imagen 3">
+                <figcaption>Descripción Ejemplo 3 (opcional)</figcaption>
+            </figure>
+            <figure class="item-galeria">
+                <img src="https://latorremx.vtexassets.com/assets/vtex.file-manager-graphql/images/051c1a38-9057-4c15-aabe-0ceb69344824___8fecce96ab7b93603e0ab0fec7b05cf5.jpg" alt="Imagen 1">
+                <figcaption>Descripción Ejemplo 4 (opcional)</figcaption>
+            </figure>
+            <!-- .. otras imágenes .. -->
+        </div>
+        <nav class="navegacion-galeria">
+            <button class="boton-galeria boton-anterior">Anterior</button>
+                   <div class="indicadores-galeria" id="indicadores"></div>
+            <button class="boton-galeria boton-siguiente">Siguiente</button>
+        </nav>
+
+ 
+    </section>
+    
+
+    <section class="informacion" id="inicio">
+        <img src="Assets/la torre.jpg" alt="avatar">
+        <h1 class="titulo">La Torre</h1>
+        
+            <div class="divider-custom divider-light">
+                <div class="divider-custom-line"></div>
+                <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                <div class="divider-custom-line"></div>
+            </div>
+        <p class="">Ya puedes realizar tus compras en linea. Aprovecha desde la comodidad de tu hogar.</p>
+    </section>
+
+    <section class="info" id="categorias">
+        <h2>Categorias</h2>
+        <div class="contenedor-categorias">
+
+            <figure class="tarjeta-categoria" onclick="window.location.href='./pages/marca.html';">
+                <img class="img-categoria" src="Assets/categorias/abarrotes.webp" alt="Abarrotes" />
+                <p>Abarrotes</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/bebes.jpg" alt="Atletismo" />
+                <p>Bebés</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/bebidas.jpg" alt="Atletismo" />
+                <p>Bebidas</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/belleza.webp" alt="Atletismo" />
+                <p>Belleza</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/carnes.jpg" alt="Atletismo" />
+                <p>Carnes</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/congelados.jpg" alt="Atletismo" />
+                <p>Congelados</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/embutidos.webp" alt="Atletismo" />
+                <p>Embutidos</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/lacteos.jpg" alt="Atletismo" />
+                <p>Lácteos</p>
+            </figure>
+
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/limpieza.webp" alt="Atletismo" />
+                <p>Limpieza</p>
+            </figure>
+            <figure class="tarjeta-categoria">
+                <img class="img-categoria" src="Assets/categorias/mascotas.webp" alt="Atletismo" />
+                <p>Limpieza</p>
+            </figure>
+        </div>
+
+        <nav class="navegacion-categoria">
+            <button class="boton-categoria categoria-anterior">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="boton-categoria categoria-siguiente">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </nav>
+
+    </section>
+
+    <section class="tarjetas" id="favoritos">
+        <h1 class="titulo">La Torre</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+        <div class="contenedor-tarjetas">
+
+           <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/huevos.webp" height="200cm" alt="huevos">   
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/leche.webp" height="200cm" alt="leche">
+            </div>
+            <div class="tarjeta">
+                    <img class="tarjeta-imagen" src="Assets/doritos.webp" height="200cm" alt="doritos">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/carne.webp" height="200cm" alt="Carne">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/salmon.webp" height="200cm" alt="Salmón">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/integral.webp"  height="200cm"alt="bimbo">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/oreo.webp"  height="200cm"alt="oreo">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/coca.webp"  height="200cm"alt="Coca Cola">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/coca 2.webp"  height="200cm"alt="Coca Cola + Fanta Naranja">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/queso crema.webp"  height="200cm"alt="Queso Crema">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/nutella.webp"  height="200cm"alt="nutella">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/atun.webp"  height="200cm"alt="atun">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/papel.webp"  height="200cm"alt="Papel">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/shampu.webp"  height="200cm"alt="Shampu">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/tinte.webp"  height="200cm"alt="Tinte">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/tinte cafe.webp"  height="200cm"alt="Tinte Café">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/juguetes.webp"  height="200cm"alt="Juguete">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/concen.webp"  height="200cm"alt="Alimento de Perro">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/sobre.webp"  height="200cm"alt="Sobre de alimento de perro">
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/gatito.webp"  height="200cm"alt="Alimento de Gato ">
+            </div>
+    </section>
+
+    </section>
+
+    <section class="sobre-mi" id="sobreMi">
+        <h1 class="titulo">Nuestra Historia</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+        <div class="dos-columnas">
+            <p class="columna"> Todo inició en 1950, con el gran sueño de don Ernesto Ruiz Sáenz de Tejada al comprar la Cremería París, ubicada originalmente en la 7.ª av. entre 1.ª y 2.ª calle zona 9, desde donde repartía sus productos en bicicleta todos los días. Por solicitud de sus clientes, don Ernesto empezó a ofrecer abarrotes y otros productos del campo. La Cremería evolucionó a una abarrotería de autoservicio, con una única caja registradora para agilizar la atención de sus clientes.</p>
+            <p class="columna">Tras 5 años, don Neto y su esposa, doña Margarita Sinibaldi de Ruiz, ya alquilaban una casa muy cerca de su negocio, en donde con el consentimiento del dueño, construyó un local más grande y mejor surtido. Así nació el primer supermercado La Torre, nombrado así por estar ubicado al pie de la Torre del Reformador, en la zona 9 capitalina. Somos una cadena de supermercados 100% guatemalteca fundada en 1950, con 112 supermercados en toda la república.</p>
+        </div>
+
+    </section>
+
+    <section class="contacto" id="contacto">
+        <h1 class="titulo">Contacto</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+        <div class="contenedor-formulario">
+
+            <form id="formulario" action="/enviar-datos" method="post">
+
+                <label class="etiqueta" for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+           
+                <label class="etiqueta" for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" required>
+            
+                <label class="etiqueta" for="tel">Número de Teléfono</label>
+                <input type="tel" id="tel" name="tel" required>
+
+                <label class="etiqueta" for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="mensaje" cols="30" rows="10"></textarea>
+                 
+                
+                <button type="submit">Enviar</button>
+                <a href="mailto:ceduelvalleant@gmail.com" id="envioCorreo"></a>
+            </form>
+
+        </div>
+        
+    </section>
+
+    <footer class="contenedor-footer">
+        <div class="tres-columnas">
+            <div class="columna-ubicacion">
+                <h1>Ubicación</h4>
+                <p>Sacatepéquez, Guatemala</p>
+                <div class="mapa">
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.854833176665!2d-90.7432644145899!3d14.55029278496435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85890faedd695007%3A0x7fc00e1d7318e32e!2sSupermercado%20La%20Torre%20Plaza%20Telares!5e0!3m2!1sen!2sgt!4v1779296797559!5m2!1sen!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+            
+
+            <div class="columna-otros">
+
+                <div class="filas-footer">
+                    <h3>La Torre</h3>
+                    <h3 >Encuentranos en Redes Sociales</h3>
+                    <div class="contenedor-sociales">
+                        <a href="https://www.facebook.com/supermercadoslatorre" target="_blank" class="icono-social facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://linkedin.com" target="_blank" class="icono-social linkedin" >
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="modoTarjeta" class="modo">
+        <div class="contenido-tarjeta">
+            <button class="cerrar-modo" id="cerrarModo">&times;</button>
+            <img id="modoImg" src="" alt="Pasatiempo">
+            <h2 id="modoTitulo"></h2>
+            <div class="divider-custom divider-light">
+                <div class="divider-custom-line"></div>
+                <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                <div class="divider-custom-line"></div>
+            </div>
+            <p id="modoDescripcion"></p>
+        </div>
+    </div>
+    
+
+    <script src="JS/scripts.js"></script>
+
+</body>
+</html>

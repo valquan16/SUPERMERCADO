@@ -1,0 +1,664 @@
+
+:root{
+    --morado: #7e1b80;
+    --naranja: #ff8e15;
+    --blanco: #FFFBFF;
+    --rosa: #ee3595;
+}
+
+body{
+    margin: 0;
+    background-color:var(--rosa);
+    font-family: 'Lato', sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1, h2, h3, h4{
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    font-weight: bold; 
+}
+
+section{
+    background-color: var(--naranja);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.encabezado{
+    width: 100%;
+    background-color: var(--morado);
+    height: 60px;
+    padding: 5px 0%; /* El primero indica arriba y abajo el segundo a los lados */
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    width: 100%;
+    background-color: var(--rosa);
+    padding: 10px 20px;
+    position: fixed; /* Mantiene la barra arriba */
+    top: 0;
+    left: 0;
+    box-sizing: border-box; /* Asegura el padding correcto */
+    color: white;
+    box-shadow: 0 2px 10px var(--morado);
+    z-index: 1000;
+}
+
+.barra-menu{
+    width: 100%;
+    background-color: var(--rosa);
+    display: inline;
+}
+
+.contenedor-menu{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.logo{
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.boton-menu{
+    display: none;
+    font-weight: 700; 
+    color: white;
+    padding: 0.8rem;
+    background-color: #bce5ab;
+    border: none;
+    border-radius: 0.5rem ;
+    cursor: pointer; /* Cambia el cursor a la manito */
+    transition: all 0.3s ease 0s; /* Tiempo de cambio de hover */
+}
+
+/* Efecto hover (lo que sucede cuando se pasa el cursor sobre el elemento */
+/* .boton-menu:hover{
+    border: 5px solid white;
+} */
+
+.nav-links {
+    list-style: none; /* Quita los puntos */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Espacio entre elementos */
+    transition: all 0.3s ease;
+}
+
+.nav-links a {
+    text-decoration: none; /* Quita subrayado */
+    color: white;
+    font-size: 18px;
+    padding: 5px 10px;
+    transition: all 0.2s;
+}
+
+.nav-links li:hover{
+    transform: scale(1.1); /* Aumenta el tamaño del texto*/
+}
+
+.nav-links a:hover {
+    color: var(--morado);
+}
+
+/* Barra de búsqueda */
+.contenedor-busqueda{
+    position: relative;
+    border-bottom: 1px solid orange;
+}
+
+
+.contenedor-busqueda input{
+    padding: 10px;
+    padding-right: 35px;
+    border-radius: 5px 0 0 5px;
+    border: 0;
+    outline: orange;
+    font-size: 1rem;
+}
+
+.contenedor-busqueda button{
+    background-color: orange;
+    padding: 10px;
+    position: absolute;
+    border: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    border-radius: 0 5px 5px o;
+    color: white;
+    cursor: pointer; 
+}
+
+
+.contenedor-busqueda{
+    position: relative;
+    border-bottom: 1px solid orange;
+}
+
+.contenedor-busqueda input{
+    padding: 10px;
+    padding-right: 35px;
+    border-radius: 5px 0 0 5px;
+    border: 0;
+    outline: orange;
+    font-size: 1rem;
+}
+
+.contenedor-busqueda button{
+    background-color: orange;
+    padding: 10px;
+    position: absolute;
+    border: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    border-radius: 0 5px 5px var(--bs-orange);
+    color: white;
+    cursor: pointer; 
+}
+
+
+/*Carrusel de imágenes o Slider*/
+#galeria {
+    z-index: 1; 
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    padding: 0;
+}
+
+.contenedor-galeria {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.item-galeria {
+    min-width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.item-galeria img {
+    width: 100%;
+    display: block;
+    align-items: center;
+}
+
+/* Indicadores de punto */
+.indicadores-galeria {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.punto {
+    width: 12px;
+    height: 12px;
+    background-color: var(--bs-gray);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.punto.activo {
+    background-color: var(--bs-orange);
+}
+
+/* Navegación del carrusel */
+.navegacion-galeria {
+    /* background-color: white; */
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: -20px;
+}
+
+.boton-galeria {
+    background-color: var(--bs-orange);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.boton-galeria:hover {
+    background-color: var(--bs-gray);
+}
+
+.informacion{
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20210420/pngtree-orange-and-purple-abstract-background-design-for-banner-business-image_632631.jpg);
+        background-size: cover; 
+}
+
+.informacion h1{
+    margin-bottom: 0;
+}
+
+.informacion p{
+    font-size: 20pt;
+    margin: 5px 0;
+}
+
+/* Carrusel de categorias */
+.info {
+    padding: 25px 0;
+    width: 100%;
+    overflow: hidden; /* Para quitar la barra de desplazamiento inferior*/
+    position: relative;
+}
+
+.contenedor-categorias {
+    width: 90%; 
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 25px; /* Espacio entre tarjetas */
+    margin: 0 auto;
+}
+
+.tarjeta-categoria {
+    margin: 10px;
+    min-width: calc(10% - 10px); /* Muestra las tarjetas, se ajusta el porcentaje según quieras ver más o menos */
+    min-height: calc(10% - 10px);
+    box-sizing: border-box;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px var(--bs-gray);
+    display: flex;
+    flex-direction: column;    
+    align-items: center;
+    cursor: pointer; 
+}
+
+.img-categoria{
+    width: 90%;
+    border-radius: 50%;
+}
+
+
+/* Navegación del carrusel */
+/* Posicionar los botones a los lados */
+.navegacion-categoria {
+    background-color: transparent;
+    box-shadow: 0 2px 10px transparent;
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    top: 50%; /* Centrado vertical */
+    transform: translateY(-50%);
+    z-index: 10;
+    pointer-events: none; /* Permite hacer clic a través de la barra si es necesario */
+}
+
+.boton-categoria {
+    pointer-events: auto; /* Reactiva el clic solo en los botones */
+    background-color: var(--bs-orange);
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 1.2rem;
+}
+
+.informacion img{
+    width: 240px;
+    border-radius: 50%;
+}
+
+
+.boton-tarjeta{
+    
+    background-color: #ff8e15;
+    height: 1cm;
+    
+}
+
+
+.contenedor-tarjetas{
+    width: 80%;
+    max-width: 1200px;
+    margin: 20px auto 0;
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); /* Columnas en automatico */
+    gap: 20px;
+    padding: 0 20px;
+    min-height: 100vh;
+}
+
+.tarjeta{
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.tarjeta:hover {
+    background-color: var(--rosa);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(111, 66, 193, 0.4);
+}
+
+.tarjeta img{
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+.sobre-mi{
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20210420/pngtree-orange-and-purple-abstract-background-design-for-banner-business-image_632631.jpg);
+        background-size: cover; 
+}
+
+.dos-columnas {
+    max-width: 1200px;
+    padding: 0 40px;
+    display: flex; /* Convierte el contenedor en flexbox */
+    gap: 40px;
+    box-sizing: border-box; /*incluye los bordes en el tamaño*/
+}
+
+.columna{
+    flex: 1; /* Hace que cada columna ocupe el mismo ancho */
+    line-height: 1.15;
+    font-size: 1.1rem;
+}
+
+.contenedor-footer{
+    width: 100%;
+    box-sizing: border-box;
+    border-top: 1px solid var(--blanco); /* Linea de divisón opcional */
+}
+
+.mapa {
+    width: 100%;
+    height: 350px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+.tres-columnas{
+    width: 90%;   
+    display: grid;
+    grid-template-columns: 75% 25%;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.columna-otros{
+    /*place-items: center; /* Centra los datos en un grid */
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.filas-footer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filas-footer h3{
+    text-align: center;
+}
+
+.contenedor-sociales{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+
+.icono-social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--naranja);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.icono-social:hover{
+    background-color: var(--morado);
+    transform: translateY(-5px);
+}
+
+
+.divider-custom {
+  margin: 1.25rem 0 1.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.divider-custom .divider-custom-line {
+  width: 100%;
+  max-width: 7rem;
+  height: 0.25rem;
+  background-color: #2c3e50;
+  border-radius: 1rem;
+  border-color: #2c3e50;
+}
+.divider-custom .divider-custom-line:first-child {
+  margin-right: 1rem;
+}
+.divider-custom .divider-custom-line:last-child {
+  margin-left: 1rem;
+}
+.divider-custom .divider-custom-icon {
+  color: #2c3e50;
+  font-size: 2rem;
+}
+.divider-custom.divider-light .divider-custom-line {
+  background-color: #fff;
+}
+.divider-custom.divider-light .divider-custom-icon {
+  color: #fff;
+}
+
+.contenedor-formulario{
+    background-color: var(--rosa);
+    width: 90%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+#formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formulario label{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+/* --- ESTILOS DE LA VENTANA EMERGENTE (MODAL) --- */
+.modo {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.modo.show {
+    display: flex;
+    opacity: 1;
+}
+
+.contenido-tarjeta {
+    background-color: var(--naranja);
+    padding: 30px;
+    border: 2px solid var(--blanco);
+    width: 90%;
+    max-width: 450px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transform: scale(0.7);
+    transition: transform 0.3s ease;
+}
+
+.modo.show .contenido-tarjeta {
+    transform: scale(1);
+}
+
+.contenido-tarjeta img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.contenido-tarjeta h2 {
+    color: var(--rosa);
+    margin: 10px 0;
+}
+
+.contenido-tarjeta p {
+    line-height: 1.5;
+    color: #e9ecef;
+}
+
+.cerrar-modo {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.cerrar-modo:hover {
+    color: var(--naranja);
+}
+
+
+@media (max-width: 768px){
+
+    .boton-menu{
+        display: block;
+
+    }
+
+    .nav-links{
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem 0;
+        clip-path: circle(0px at 90% - 10%);
+        pointer-events: none;
+        transition: all 0.4s ease;
+    }
+
+    .nav-links.active{
+        clip-path: circle(1000px at 90% - 10%);
+        pointer-events: all;
+        background-color: var(--rosa) ;
+    }
+
+    .nav-links li{
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.3s ease;
+
+    }
+
+    .nav-links.active li{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .nav-links li:nth-child(1){transition-delay: 0.1s;}
+    .nav-links li:nth-child(2){transition-delay: 0.2s;}
+    .nav-links li:nth-child(3){transition-delay: 0.3s;}
+    .nav-links li:nth-child(4){transition-delay: 0.4s;}
+
+    .dos-columnas {
+        margin: 0 15px;
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .tres-columnas {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .mapa-box {
+        max-width: 320px;
+        margin: 10px auto 0;
+    }
+
+}
