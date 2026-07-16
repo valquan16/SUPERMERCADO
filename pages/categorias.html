@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos</title>
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.png" />
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+
+</head>
+<body>
+    <header class="encabezado">
+        <a href="../index.html">← Volver</a>
+        <h1 id="titulo-categoria">Productos</h1>
+    </header>
+
+    <section id="contenedor-productos" class="contenedor-tarjetas"></section>
+
+    <script src="../js/scripts.js"></script>
+
+    <script>
+        // Lógica de filtrado limpia
+        const params = new URLSearchParams(window.location.search);
+        const categoria = params.get('cat');
+        
+        document.getElementById('titulo-categoria').innerText = "Categoría: " + categoria;
+
+        // Usamos una función anónima para evitar duplicidad al declarar variables globales
+        window.addEventListener('load', () => {
+            if (typeof productosDB !== 'undefined') {
+                const filtrados = productosDB.filter(p => p.categoria === categoria);
+                const contenedor = document.getElementById('contenedor-productos');
+                
+                contenedor.innerHTML = "";
+                filtrados.forEach(p => {
+                    contenedor.innerHTML += `
+                        <div class="tarjeta">
+                            <h3>${p.nombre}</h3>
+                            <img src="../${p.img}" alt="${p.nombre}">
+                            <p>Q. ${p.precio}</p>
+                        </div>
+                    `;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

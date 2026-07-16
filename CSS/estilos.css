@@ -192,7 +192,7 @@ nav {
 
 .contenedor-galeria {
     display: flex;
-    transition: transform 0.5s ease-in-out;
+    transition: transform 0.3s ease-in-out;
 }
 
 .item-galeria {
@@ -218,13 +218,13 @@ nav {
 .punto {
     width: 12px;
     height: 12px;
-    background-color: var(--bs-gray);
+    background-color: var(--naranja);
     border-radius: 50%;
     cursor: pointer;
 }
 
 .punto.activo {
-    background-color: var(--bs-orange);
+    background-color: var(--rosa);
 }
 
 /* Navegación del carrusel */
@@ -237,7 +237,7 @@ nav {
 }
 
 .boton-galeria {
-    background-color: var(--bs-orange);
+    background-color: var(--naranja);
     color: white;
     border: none;
     padding: 10px 20px;
@@ -246,7 +246,7 @@ nav {
 }
 
 .boton-galeria:hover {
-    background-color: var(--bs-gray);
+    background-color: var(--rosa);
 }
 
 .informacion{
@@ -308,7 +308,7 @@ nav {
     display: flex;
     justify-content: space-between;
     top: 50%; /* Centrado vertical */
-    transform: translateY(-50%);
+    transform: translateY(-10%);
     z-index: 10;
     pointer-events: none; /* Permite hacer clic a través de la barra si es necesario */
 }
@@ -324,10 +324,6 @@ nav {
     font-size: 1.2rem;
 }
 
-.informacion img{
-    width: 240px;
-    border-radius: 50%;
-}
 
 /* Productos, estilos de tarjetas modificados*/
 .contenedor-tarjetas {
@@ -392,41 +388,6 @@ nav {
     
 }
 
-
-.contenedor-tarjetas{
-    width: 80%;
-    max-width: 1200px;
-    margin: 20px auto 0;
-    display: grid;
-    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); /* Columnas en automatico */
-    gap: 20px;
-    padding: 0 20px;
-    min-height: 100vh;
-}
-
-.tarjeta{
-    padding: 20px;
-    border-radius: 15px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-sizing: border-box;
-}
-
-.tarjeta:hover {
-    background-color: var(--rosa);
-    transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(111, 66, 193, 0.4);
-}
-
-.tarjeta img{
-    width: 100%;
-    max-width: 280px;
-    height: auto;
-    border-radius: 8px;
-}
 
 
 .sobre-mi{
