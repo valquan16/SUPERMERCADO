@@ -1,4 +1,8 @@
 
+* { 
+    box-sizing: border-box; 
+}
+
 :root{
     --morado: #7e1b80;
     --naranja: #ff8e15;
@@ -58,6 +62,7 @@ nav {
     width: 100%;
     background-color: var(--rosa);
     display: inline;
+    height: auto;
 }
 
 .contenedor-menu{
@@ -409,6 +414,15 @@ nav {
     font-size: 1.1rem;
 }
 
+/*Pie de página*/
+.pie-pagina {
+    width: 100%;
+    background-color: #4b2c75;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 20px;
+}
+
 .contenedor-footer{
     width: 100%;
     box-sizing: border-box;
@@ -430,35 +444,40 @@ nav {
 }
 
 
-.tres-columnas{
-    width: 90%;   
-    display: grid;
-    grid-template-columns: 75% 25%;
-    gap: 50px;
+.contenedor-footer {
+    display: flex;
+    justify-content: space-between;
     max-width: 1200px;
     margin: 0 auto;
+    flex-wrap: wrap; /* Esto es clave: si no caben las 4, se mueven abajo */
+    gap: 20px;      /* Añadimos espacio entre columnas */
 }
 
-.columna-otros{
-    /*place-items: center; /* Centra los datos en un grid */
-    margin-top: 50px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.columna {
+    flex: 1; 
+    min-width: 220px; /* Un poco más pequeño para acomodar las 4 columnas */
 }
 
-.filas-footer{
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 20px;
+.columna h3 {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    border-bottom: 2px solid #7d5aa6; /* Opcional: línea decorativa */
+    display: inline-block;
+    padding-bottom: 5px;
 }
 
-.filas-footer h3{
-    text-align: center;
+.columna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.columna ul li {
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+.columna ul li a{
+    color: white;
 }
 
 .contenedor-sociales{
@@ -467,16 +486,14 @@ nav {
     gap: 20px;
 }
 
-
 .icono-social{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: var(--naranja);
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    color: white;
+    color: black;
     font-size: 24px;
     text-decoration: none;
     transition: transform 0.3s ease, background-color 0.3s ease;
@@ -484,50 +501,34 @@ nav {
 }
 
 .icono-social:hover{
-    background-color: var(--morado);
+    background-color: var(--blanco);
     transform: translateY(-5px);
 }
 
-
-.divider-custom {
-  margin: 1.25rem 0 1.5rem;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.divider-custom .divider-custom-line {
-  width: 100%;
-  max-width: 7rem;
-  height: 0.25rem;
-  background-color: #2c3e50;
-  border-radius: 1rem;
-  border-color: #2c3e50;
-}
-.divider-custom .divider-custom-line:first-child {
-  margin-right: 1rem;
-}
-.divider-custom .divider-custom-line:last-child {
-  margin-left: 1rem;
-}
-.divider-custom .divider-custom-icon {
-  color: #2c3e50;
-  font-size: 2rem;
-}
-.divider-custom.divider-light .divider-custom-line {
-  background-color: #fff;
-}
-.divider-custom.divider-light .divider-custom-icon {
-  color: #fff;
+.modal{ 
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0; 
+    top: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0,0,0,0.5); 
 }
 
-.contenedor-formulario{
-    background-color: var(--rosa);
-    width: 90%;
-    max-width: 600px;
-    padding: 25px;
-    border-radius: 20px;
-    box-sizing: border-box;
+
+.modal-contenido{ 
+    background: white; 
+    margin: 10% auto; 
+    padding: 20px; 
+    width: 50%; 
+    border-radius: 8px; 
+}
+
+.cerrar-modal{ 
+    float: right; 
+    cursor: pointer; 
+    font-size: 28px; 
 }
 
 #formulario{
@@ -539,80 +540,6 @@ nav {
 #formulario label{
     margin-top: 10px;
     font-weight: bold;
-}
-
-
-/* --- ESTILOS DE LA VENTANA EMERGENTE (MODAL) --- */
-.modo {
-    display: none;
-    position: fixed;
-    z-index: 2000;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.85);
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-}
-
-.modo.show {
-    display: flex;
-    opacity: 1;
-}
-
-.contenido-tarjeta {
-    background-color: var(--naranja);
-    padding: 30px;
-    border: 2px solid var(--blanco);
-    width: 90%;
-    max-width: 450px;
-    border-radius: 15px;
-    text-align: center;
-    position: relative;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-    transform: scale(0.7);
-    transition: transform 0.3s ease;
-}
-
-.modo.show .contenido-tarjeta {
-    transform: scale(1);
-}
-
-.contenido-tarjeta img {
-    width: 100%;
-    max-width: 220px;
-    height: auto;
-    border-radius: 10px;
-    margin-bottom: 15px;
-}
-
-.contenido-tarjeta h2 {
-    color: var(--rosa);
-    margin: 10px 0;
-}
-
-.contenido-tarjeta p {
-    line-height: 1.5;
-    color: #e9ecef;
-}
-
-.cerrar-modo {
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 2rem;
-    cursor: pointer;
-    transition: color 0.2s;
-}
-
-.cerrar-modo:hover {
-    color: var(--naranja);
 }
 
 

@@ -106,7 +106,7 @@
                 <p>Carnes</p>
             </figure>
 
-            <figure class="tarjeta-categoria" onclick="window.location.href='./pages/categorias.html?cat=Lácteos';">
+            <figure class="tarjeta-categoria" onclick="window.location.href='./pages/categorias.html?cat=Lacteos';">
                 <img class="img-categoria" src="Assets/categorias/lacteos.jpg" alt="lacteos" />
                 <p>Lácteos</p>
             </figure>
@@ -152,116 +152,94 @@
             <!-- Botones para cambiar entre páginas -->
         </div>
     </section>
-
-    <section class="tarjetas" id="favoritos">
-        <h1 class="titulo">La Torre</h1>
-
-        <div class="divider-custom divider-light">
-            <div class="divider-custom-line"></div>
-            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-            <div class="divider-custom-line"></div>
-        </div>
-
-        
+<section class="suscripcion">
+        <h3>¡Recibe promociones!</h3>
+        <form id="formSuscripcion">
+            <input type="email" id="emailSus" placeholder="Tu correo" required>
+            <button type="submit">Suscribirme</button>
+        </form>
     </section>
 
-    </section>
-
-    <section class="sobre-mi" id="sobreMi">
-        <h1 class="titulo">Nuestra Historia</h1>
-
-        <div class="divider-custom divider-light">
-            <div class="divider-custom-line"></div>
-            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-            <div class="divider-custom-line"></div>
-        </div>
-
-        <div class="dos-columnas">
-            <p class="columna"> Todo inició en 1950, con el gran sueño de don Ernesto Ruiz Sáenz de Tejada al comprar la Cremería París, ubicada originalmente en la 7.ª av. entre 1.ª y 2.ª calle zona 9, desde donde repartía sus productos en bicicleta todos los días. Por solicitud de sus clientes, don Ernesto empezó a ofrecer abarrotes y otros productos del campo. La Cremería evolucionó a una abarrotería de autoservicio, con una única caja registradora para agilizar la atención de sus clientes.</p>
-            <p class="columna">Tras 5 años, don Neto y su esposa, doña Margarita Sinibaldi de Ruiz, ya alquilaban una casa muy cerca de su negocio, en donde con el consentimiento del dueño, construyó un local más grande y mejor surtido. Así nació el primer supermercado La Torre, nombrado así por estar ubicado al pie de la Torre del Reformador, en la zona 9 capitalina. Somos una cadena de supermercados 100% guatemalteca fundada en 1950, con 112 supermercados en toda la república.</p>
-        </div>
-
-    </section>
-
-    <section class="contacto" id="contacto">
-        <h1 class="titulo">Contacto</h1>
-
-        <div class="divider-custom divider-light">
-            <div class="divider-custom-line"></div>
-            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-            <div class="divider-custom-line"></div>
-        </div>
-
-        <div class="contenedor-formulario">
-
-            <form id="formulario" action="/enviar-datos" method="post">
-
-                <label class="etiqueta" for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" required>
-           
-                <label class="etiqueta" for="correo">Correo</label>
-                <input type="email" id="correo" name="correo" required>
-            
-                <label class="etiqueta" for="tel">Número de Teléfono</label>
-                <input type="tel" id="tel" name="tel" required>
-
-                <label class="etiqueta" for="mensaje">Mensaje</label>
-                <textarea name="mensaje" id="mensaje" cols="30" rows="10"></textarea>
-                 
-                
-                <button type="submit">Enviar</button>
-                <a href="mailto:ceduelvalleant@gmail.com" id="envioCorreo"></a>
-            </form>
-
-        </div>
-        
-    </section>
-
-    <footer class="contenedor-footer">
-        <div class="tres-columnas">
-            <div class="columna-ubicacion">
-                <h1>Ubicación</h4>
-                <p>Sacatepéquez, Guatemala</p>
-                <div class="mapa">
-                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.854833176665!2d-90.7432644145899!3d14.55029278496435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85890faedd695007%3A0x7fc00e1d7318e32e!2sSupermercado%20La%20Torre%20Plaza%20Telares!5e0!3m2!1sen!2sgt!4v1779296797559!5m2!1sen!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <footer class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna">
+                <h3>NOSOTROS</h3>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li>Zonas De Cobertura</li>
+                    <li>Conócenos</li>
+                    <li>Amando Guate</li>
+                    <li>Contáctanos</li>
+                </ul>
             </div>
-        </div>
 
-            
+            <div class="columna">
+                <h3>ATENCIÓN AL CLIENTE</h3>
+                <ul>
+                    <li>Horario</li>
+                    <li>Preguntas Frecuentes</li>
+                </ul>
+            </div>
 
-            <div class="columna-otros">
+            <div class="columna">
+                <h3>ENLACES</h3>
+                <ul>
+                    <li>Términos Y Condiciones</li>
+                    <li>Políticas De Privacidad</li>
+                </ul>
+            </div>
 
-                <div class="filas-footer">
-                    <h3>La Torre</h3>
-                    <h3 >Encuentranos en Redes Sociales</h3>
-                    <div class="contenedor-sociales">
-                        <a href="https://www.facebook.com/supermercadoslatorre" target="_blank" class="icono-social facebook">
-                            <i class="fa-brands fa-facebook-f"></i>
-                        </a>
+            <div class="columna">
 
-                        <a href="https://linkedin.com" target="_blank" class="icono-social linkedin" >
-                            <i class="fa-brands fa-linkedin-in"></i>
-                        </a>
-                    </div>
-
+                <h3>CONTACTO</h3>
+                <div class="contenedor-sociales">
+                    <a href="#" class="icono-social"> <i class="fa-brands fa-whatsapp"></i> </a>
+                    <a href="#" class="icono-social"> <i class="fa-regular fa-envelope"></i> </a>
                 </div>
 
+                <p>2376-7474</p>
+                <p>servicioalcliente@supermercadoslatorre.com</p>
+                
+                <p>Síguenos en nuestras social</p>
+                <div class="contenedor-sociales">
+                    <a href="#" class="icono-social"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icono-social"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="icono-social"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
             </div>
+
         </div>
     </footer>
 
 
-    <div id="modoTarjeta" class="modo">
-        <div class="contenido-tarjeta">
-            <button class="cerrar-modo" id="cerrarModo">&times;</button>
-            <img id="modoImg" src="" alt="Pasatiempo">
-            <h2 id="modoTitulo"></h2>
-            <div class="divider-custom divider-light">
-                <div class="divider-custom-line"></div>
-                <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                <div class="divider-custom-line"></div>
-            </div>
-            <p id="modoDescripcion"></p>
+    <!-- Tarjeta modal para el contaco como las que se tenian en los hobbies -->
+    <div id="modalContacto" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal">&times;</span>
+            <h2>Contáctanos</h2>
+
+    <!-- Se movio y edito la sección del contacto por medio de gmail -->
+            <div class="contenedor-formulario">
+                <form id="formulario" action="/enviar-datos" method="post">
+
+                    <label class="etiqueta" for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+            
+                    <label class="etiqueta" for="correo">Correo</label>
+                    <input type="email" id="correo" name="correo" required>
+                
+                    <label class="etiqueta" for="tel">Número de Teléfono</label>
+                    <input type="tel" id="tel" name="tel" required>
+
+                    <label class="etiqueta" for="mensaje">Mensaje</label>
+                    <textarea name="mensaje" id="mensaje" cols="30" rows="10"></textarea>
+                    
+                    
+                    <button type="submit">Enviar</button>
+                    <a href="mailto:ceduelvalleant@gmail.com" id="envioCorreo"></a>
+                </form>
+            </div>       
+
         </div>
     </div>
     
