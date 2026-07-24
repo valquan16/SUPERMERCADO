@@ -1,4 +1,3 @@
-
 * { 
     box-sizing: border-box; 
 }
@@ -123,6 +122,22 @@ nav {
 
 .nav-links a:hover {
     color: var(--morado);
+}
+
+/*Carrito*/
+.modal-carrito {
+    display: none; /*Oculto por defecto*/
+    position: absolute;
+    top: 40px; /*Ajusta según el tamaño de tu menú*/
+    right: 0;
+    width: 250px;
+    max-height: 300px;
+    background: rgb(242, 169, 0);
+    border: 1px solid #ccc;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+    overflow-y: auto;
 }
 
 /* Barra de búsqueda */
@@ -408,11 +423,7 @@ nav {
     box-sizing: border-box; /*incluye los bordes en el tamaño*/
 }
 
-.columna{
-    flex: 1; /* Hace que cada columna ocupe el mismo ancho */
-    line-height: 1.15;
-    font-size: 1.1rem;
-}
+
 
 /*Pie de página*/
 .pie-pagina {
@@ -421,26 +432,6 @@ nav {
     color: white;
     padding: 40px 20px;
     margin-top: 20px;
-}
-
-.contenedor-footer{
-    width: 100%;
-    box-sizing: border-box;
-    border-top: 1px solid var(--blanco); /* Linea de divisón opcional */
-}
-
-.mapa {
-    width: 100%;
-    height: 350px;
-    border-radius: 8px;
-    overflow: hidden;
-    margin-top: 10px;
-}
-
-.mapa iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
 }
 
 
@@ -452,6 +443,7 @@ nav {
     flex-wrap: wrap; /* Esto es clave: si no caben las 4, se mueven abajo */
     gap: 20px;      /* Añadimos espacio entre columnas */
 }
+
 
 .columna {
     flex: 1; 
@@ -503,6 +495,19 @@ nav {
 .icono-social:hover{
     background-color: var(--blanco);
     transform: translateY(-5px);
+}
+
+.derechos-autor {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid var(--blanco);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* Esto es clave: si no caben las 4, se mueven abajo */
+    gap: 20px;      /* Añadimos espacio entre columnas */
 }
 
 .modal{ 
