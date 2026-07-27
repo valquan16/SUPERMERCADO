@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+        .contenido-pagina {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            min-height: 60vh;
+        }
+        .titulo-pagina {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #000000;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .tarjeta-info {
+            background: #6915c263;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+</style>
+
+<body>
+    <main class="contenido-pagina">
+        
+        <h1 class="titulo-pagina">Horarios de Atención</h1>
+    
+
+        <div class="grid-2">
+            <div class="tarjeta-info">
+                <h2>Tiendas Físicas</h2>
+                <hr><br>
+                <p><strong>Lunes a Sábado:</strong> 7:00 AM - 11:00 PM</p>
+                <p><strong>Domingos y Festivos:</strong> 9:00 AM - 6:00 PM</p>
+            </div>
+
+            <div class="tarjeta-info">
+                <h2>Supermercado en Línea y Delivery</h2>
+                <hr><br>
+                <p><strong>Pedidos online:</strong> 24 horas / 7 días a la semana</p>
+                <p><strong>Horario de Entregas a Domicilio:</strong> 8:30 AM - 10:30 PM</p>
+            </div>
+        </div>
+        
+    </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+        .contenido-pagina {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            min-height: 60vh;
+        }
+        .titulo-pagina {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #020000;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .tarjeta-info {
+            background: #ffdc5e;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgb(252, 155, 0);
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+</style>
+
+
+<body>
+    <main class="contenido-pagina">
+        
+        <h1 class="titulo-pagina">Conócenos</h1>
+
+        <div class="tarjeta-info">
+            <h2>Nuestra Historia</h2>
+            <p>En Supermercados La Torre, llevamos décadas trabajando para brindar a las familias guatemaltecas la mejor experiencia de compra, combinando productos frescos de calidad, precios competitivos y un servicio cálido y humano.</p>
+        </div>
+
+        <div class="grid-2">
+            <div class="tarjeta-info">
+                <h2> Misión</h2>
+                <p>Facilitar la vida de nuestros clientes ofreciendo una amplia variedad de productos de primera necesidad y servicios innovadores en tiendas físicas y plataformas digitales.</p>
+            </div>
+            <div class="tarjeta-info">
+                <h2>Visión</h2>
+                <p>Ser la cadena de supermercados preferida en Guatemala, reconocida por nuestra excelencia en servicio, frescura de productos y compromiso con el desarrollo de nuestras comunidades.</p>
+            </div>
+        </div>
+        
+    </main>
+</body>
+</html>

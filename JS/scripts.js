@@ -123,28 +123,34 @@ if (contenedorCategorias && btnAnterior && btnSiguiente){
 
 }
 
+// Agregué más producto para que hayna como mínimo 3 productos por categoría
 // Base de datos para mostrar los productos
 const productosDB= [
     { id: 1, nombre: "huevos", img: "Assets/huevos.webp", categoria: "Abarrotes", precio: "45" },
     { id: 2, nombre: "leche", img: "Assets/leche.webp", categoria: "Lacteos", precio: "26" },
     { id: 3, nombre: "doritos", img: "Assets/doritos.webp", categoria: "Abarrotes", precio: "16" },
     { id: 4, nombre: "carne", img: "Assets/carne.webp", categoria: "Carnes", precio: "98" },
-    { id: 5, nombre: "salmon", img: "Assets/salmon.webp", categoria: "Carnes", precio: "225" },
+    { id: 5, nombre: "salmón", img: "Assets/salmon.webp", categoria: "Carnes", precio: "225" },
     { id: 6, nombre: "bimbo", img: "Assets/integral.webp", categoria: "Abarrotes", precio: "29" },
     { id: 7, nombre: "oreo", img: "Assets/oreo.webp", categoria: "Abarrotes", precio: "36" },
-    { id: 8, nombre: "cocacola", img: "Assets/coca.webp", categoria: "Bebidas", precio: "44" },
-    { id: 9, nombre: "cocacolaynaranja", img: "Assets/coca 2.webp", categoria: "Bebidas", precio: "35" },
+    { id: 8, nombre: "coca-cola", img: "Assets/coca.webp", categoria: "Bebidas", precio: "44" },
+    { id: 9, nombre: "coca-cola y fanta naranja", img: "Assets/coca 2.webp", categoria: "Bebidas", precio: "35" },
     { id: 10, nombre: "quesocrema", img: "Assets/queso crema.webp", categoria: "Lacteos", precio: "30" },
     { id: 11, nombre: "nutella", img: "Assets/nutella.webp", categoria: "Abarrotes", precio: "38" },
-    { id: 12, nombre: "atun", img: "Assets/atun.webp", categoria: "Abarrotes", precio: "12" },
+    { id: 12, nombre: "atún", img: "Assets/atun.webp", categoria: "Abarrotes", precio: "12" },
     { id: 13, nombre: "papel", img: "Assets/papel.webp", categoria: "Limpieza", precio: "48" },
-    { id: 14, nombre: "shampu", img: "Assets/shampu.webp", categoria: "Belleza", precio: "33" },
-    { id: 15, nombre: "tinte", img: "Assets/tinte.webp", categoria: "Belleza", precio: "95" },
-    { id: 16, nombre: "tintecafe", img: "Assets/tinte cafe.webp", categoria: "Belleza", precio: "67" },
-    { id: 17, nombre: "juguete", img: "Assets/juguetes.webp" , categoria: "Mascotas", precio: "78" },
-    { id: 18, nombre: "alimentoperro", img: "Assets/concen.webp", categoria: "Mascotas", precio: "13" },
-    { id: 19, nombre: "sobreperro", img:"Assets/sobre.webp", categoria: "Mascotas", precio: "5" },
-    { id: 20, nombre: "alimentogato", img: "Assets/gatito.webp", categoria: "Mascotas", precio: "97" },
+    { id: 14, nombre: "shampú", img: "Assets/shampu.webp", categoria: "Belleza", precio: "33" },
+    { id: 15, nombre: "tinte negro", img: "Assets/tinte.webp", categoria: "Belleza", precio: "95" },
+    { id: 16, nombre: "tinte café", img: "Assets/tinte cafe.webp", categoria: "Belleza", precio: "67" },
+    { id: 17, nombre: "juguete de perro", img: "Assets/juguetes.webp" , categoria: "Mascotas", precio: "78" },
+    { id: 18, nombre: "alimento de perro", img: "Assets/concen.webp", categoria: "Mascotas", precio: "13" },
+    { id: 19, nombre: "sobre de alimento para perro", img:"Assets/sobre.webp", categoria: "Mascotas", precio: "5" },
+    { id: 20, nombre: "alimento de gato", img: "Assets/gatito.webp", categoria: "Mascotas", precio: "97" },
+    { id: 21, nombre: "paquetón de cerveza gallo", img: "Assets/gallo.webp", categoria: "Bebidas", precio: "185" },
+    { id: 22, nombre: "yogurt griego", img: "Assets/yogurt.webp", categoria: "Lacteos", precio: "15" },
+    { id: 23, nombre: "pollo", img: "Assets/pollo.webp", categoria: "Carnes", precio: "33" },
+    { id: 24, nombre: "blanqueador de manchas", img: "Assets/quitamanchas.webp", categoria: "Limpieza", precio: "64" },
+    { id: 25, nombre: "limpiador multiusos", img: "Assets/limpiador.webp", categoria: "Limpieza", precio: "38" },
     // ... agrega todos los productos que quieras
 ];
 
